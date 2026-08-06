@@ -1,0 +1,85 @@
+--- a/yarmontech-premium-ui/yarmontech-premium-ui.php
++++ b/yarmontech-premium-ui/yarmontech-premium-ui.php
+@@ -3,7 +3,7 @@
+  * Plugin Name: Yarmontech Premium UI
+  * Plugin URI: https://yarmontech.com
+  * Description: UI halaman utama premium Yarmontech berfokus pelanggan, katalog Y1-Y16, konsultasi WhatsApp dan paparan responsif.
+- * Version: 2.0.0
++ * Version: 2.1.0
+@@ -19,7 +19,7 @@
+ final class Yarmontech_Premium_UI {
+-    const VERSION    = '2.0.0';
++    const VERSION    = '2.1.0';
+@@ -140,7 +140,7 @@
+-            $title['title'] = 'Yarmontech - Bina Rumah dengan AI & Teknologi';
++            $title['title'] = 'Yarmontech - Bina Rumah dengan Teknologi AI';
+--- a/yarmontech-premium-ui/templates/front-page.php
++++ b/yarmontech-premium-ui/templates/front-page.php
+@@ -66,43 +66,61 @@
+-                    <div class="yt2-kicker"><span></span> BINA RUMAH BERSAMA TEKNOLOGI AI</div>
+-                    <h1 id="yt2-hero-title">Dibina di kilang.<br><em>Disiapkan dengan presisi.</em></h1>
+-                    <p class="yt2-hero-lead">Sistem pembinaan rumah atas tanah sendiri yang menyatukan pengeluaran kilang, kawalan kualiti tiga peringkat dan pemantauan digital.</p>
++                    <div class="yt2-kicker"><span></span> AI &amp; TECHNOLOGY ECOSYSTEM PERTAMA MALAYSIA</div>
++                    <h1 id="yt2-hero-title">Bina rumah bersama <em>teknologi AI.</em></h1>
++                    <div class="yt2-hero-promise">Lebih pintar <i></i> Lebih tepat <i></i> Lebih terkawal</div>
++                    <p class="yt2-hero-lead">Ekosistem pembinaan rumah atas tanah sendiri yang menghubungkan perancangan digital, pengeluaran kilang, pemasangan tapak dan kawalan kualiti dalam satu sistem Yarmontech.</p>
++
++                    <div class="yt2-hero-ratio" aria-label="Infografik sistem pembinaan 80 peratus kilang dan 20 peratus tapak">
++                        <div class="yt2-hero-ratio-card yt2-hero-ratio-factory">
++                            <span class="yt2-ratio-icon" aria-hidden="true">[factory icon]</span>
++                            <strong>80%</strong>
++                            <p><b>Dibina &amp; diuji di kilang</b><span>Pengeluaran lebih tersusun dalam persekitaran terkawal</span></p>
++                        </div>
++                        <div class="yt2-hero-ratio-arrow" aria-hidden="true"><span></span><i>→</i></div>
++                        <div class="yt2-hero-ratio-card yt2-hero-ratio-site">
++                            <span class="yt2-ratio-icon" aria-hidden="true">[site icon]</span>
++                            <strong>20%</strong>
++                            <p><b>Pemasangan di tapak</b><span>Komponen dipasang mengikut SOP dan semakan projek</span></p>
++                        </div>
++                    </div>
++
+-                            Dapatkan Konsultasi
++                            Dapatkan Konsultasi Percuma
+-                        <a class="yt2-button yt2-button-ghost" href="#model-rumah">Teroka 16 Model</a>
++                        <a class="yt2-button yt2-button-ghost" href="#model-rumah">Teroka Model Y1-Y16</a>
+-                    <div class="yt2-hero-proof" aria-label="Kelebihan utama">
+-                        <div><strong>80%</strong><span>Dibina &amp; diuji di kilang</span></div>
+-                        <div><strong>3</strong><span>Peringkat kawalan kualiti</span></div>
+-                        <div><strong>2,000+</strong><span>Unit projek siap</span></div>
++                    <div class="yt2-hero-proof" aria-label="Bukti keyakinan pelanggan">
++                        <div><strong>2003</strong><span>Pengalaman sejak tahun 2003</span></div>
++                        <div><strong>3 Lapis</strong><span>Kawalan kualiti berperingkat</span></div>
++                        <div><strong>3 Pilihan</strong><span>Tunai, Bank dan LPPSA</span></div>
+-                        <span class="yt2-status"><i></i> SYSTEM ACTIVE</span>
++                        <span class="yt2-status"><i></i> AI SYSTEM ONLINE</span>
+-                    <h2>Factory Build Intelligence</h2>
++                    <h2>Satu ekosistem.<br><em>Setiap fasa disambungkan.</em></h2>
++                    <div class="yt2-panel-flow">
++                        <div><span>01</span><p><b>AI Planning</b><small>Model, bajet &amp; dokumentasi</small></p></div>
++                        <div><span>02</span><p><b>Factory Build</b><small>80% dibina &amp; diuji</small></p></div>
++                        <div><span>03</span><p><b>Site Assembly</b><small>20% pemasangan tapak</small></p></div>
++                        <div><span>04</span><p><b>Quality Control</b><small>Semakan 3 peringkat</small></p></div>
++                    </div>
+--- a/yarmontech-premium-ui/assets/css/yarmontech-premium-ui.css
++++ b/yarmontech-premium-ui/assets/css/yarmontech-premium-ui.css
+@@ -566,3 +566,138 @@
++/* Hero 2.1 — AI Ecosystem + 80/20 infographic */
++.yt2-hero-promise { display:flex; align-items:center; flex-wrap:wrap; gap:10px; margin-top:18px; }
++.yt2-hero-ratio { display:grid; grid-template-columns:minmax(0,1fr) 44px minmax(0,.82fr); max-width:720px; margin-top:30px; padding:8px; border:1px solid rgba(239,191,90,.28); border-radius:24px; }
++.yt2-hero-ratio-card { display:grid; grid-template-columns:45px auto minmax(0,1fr); align-items:center; gap:12px; min-height:108px; padding:18px 16px; border-radius:18px; }
++.yt2-hero-ratio-factory { background:linear-gradient(135deg,rgba(239,191,90,.16),rgba(239,191,90,.035)); }
++.yt2-hero-ratio-site { background:linear-gradient(135deg,rgba(58,167,255,.15),rgba(58,167,255,.035)); }
++.yt2-panel-flow { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
++@media (max-width:720px) { .yt2-hero-ratio { grid-template-columns:1fr 30px 1fr; } }
++@media (max-width:420px) { .yt2-hero-ratio { grid-template-columns:1fr; } .yt2-panel-flow { grid-template-columns:1fr; } }
+--- a/yarmontech-premium-ui/readme.txt
++++ b/yarmontech-premium-ui/readme.txt
+@@ -4,7 +4,7 @@
+-Stable tag: 2.0.0
++Stable tag: 2.1.0
+@@ -47,6 +47,13 @@
++= 2.1.0 =
++* Hero baharu berfokus AI Technology Ecosystem Pertama Malaysia.
++* Infografik 80% pembinaan kilang dan 20% pemasangan tapak.
++* Panel aliran AI Planning, Factory Build, Site Assembly dan Quality Control.
++* Penambahbaikan saiz tajuk dan susun atur telefon.
